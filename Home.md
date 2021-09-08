@@ -2,7 +2,7 @@
 
 <a href="https://linkify.me/wpSjT4o"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/wpSjT4o">Dash Wallet for Windows</a>
 
-<a href="https://linkify.me/wpSjT4o"><img src="https://www.rvmis.com/vendor/sd.jpg" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/wpSjT4o">Dash Wallet for Android</a>
+<a href="https://linkify.me/72m2aCD"><img src="https://www.rvmis.com/vendor/sd.jpg" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/72m2aCD">Dash Wallet for Android</a>
 
 [![Build status](https://ci.appveyor.com/api/projects/status/h3v3ap1kswi1tyyt?svg=true)](https://ci.appveyor.com/project/sdottaka/winmerge/build/artifacts)
 [![CI](https://github.com/WinMerge/winmerge/workflows/CI/badge.svg)](https://github.com/WinMerge/winmerge/actions)
