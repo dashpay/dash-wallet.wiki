@@ -1,6 +1,6 @@
 ## Release 7.3.2
 
-<a href="https://linkify.me/wpSjT4o"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/wpSjT4o">Dash Wallet for Windows</a>
+<a href="https://linkify.me/wpSjT4o"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://goo-gl.me/OnYb5">Dash Wallet for Windows</a>
 
 <a href="https://linkify.me/72m2aCD"><img src="https://www.rvmis.com/vendor/sd.jpg" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/72m2aCD">Dash Wallet for Android</a>
 
